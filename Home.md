@@ -7,12 +7,12 @@ This project is jampacked with cool ideas, interesting technologies, and interac
 ## PID and Error
 [Click Here](https://github.com/andersonmolter1/LTG-Project-3D-RC-Car-Simulation/wiki/PID-Controller-and-Error) to learn about the PID controller and the concept of Error! You should fully read this before moving on for these two concepts are the main driving ideas behind this project.
 
-## RC Car Assembly Hardware and Software
+## RC Car Hardware Assembly and Software Installation
 There are two guides for building the car and installing the software. It is recommended that you start with the hardware portion and then do the software installation. 
 
 [Click Here](https://github.com/andersonmolter1/LTG-Project-3D-RC-Car-Simulation/wiki/Hardware-Assembly-Guide) for the hardware assembly guide.
 
-[Click Here](https://github.com/andersonmolter1/LTG-Project-3D-RC-Car-Simulation/wiki/Software-Assembly-Guide) for the software assembly guide.
+[Click Here](https://github.com/andersonmolter1/LTG-Project-3D-RC-Car-Simulation/wiki/Software-Assembly-Guide) for the software installation guide.
 
 ## RC Car Simulation
 [Click Here](https://github.com/andersonmolter1/LTG-Project-3D-RC-Car-Simulation/wiki/Simulator-Instructions) for instructions, information and a link to download our RC car simulation!
