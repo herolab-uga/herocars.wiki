@@ -14,7 +14,7 @@ Much work has done to simplify this process of assembling the car itself. But to
 
 The Fritzing diagram below lays out the electrical diagram the car will follow. If you are confused by an instruction or image, it is HIGHLY recommended to come back to this guide.
 
-![Frit](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/Picture2.png)
+![Frit](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/Picture2.png)
 
 ### Required Tools and Materials
 For this project, you need a pair of safety glasses, a flat head screw driver, the car, a Raspberry Pi Zero W, a Sparkfun AutoPhat, GPIO connectors and wires, a 5 IR sensor array, hot glue gun, electrical tape, wire cutters, and a phillips screw driver.  Soldering iron is not required but can help secure connections we will make. 
@@ -22,51 +22,51 @@ For this project, you need a pair of safety glasses, a flat head screw driver, t
 ### Prepare the Car
 To prepare the car, we will take 4 screws off so we may take the top of the car off. Save these screws for we will need these later when we put the lid back on.
 
-![InitialScrews](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/ScrewPositions.jpg)
+![InitialScrews](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/ScrewPositions.jpg)
 
 Once the lid is off, we will be gaining access to more of the green, blue, yellow, and gray wires that run from the two motors to the internal of the car. If you intend on restoring the initial use of the car, with the remote that comes in the box, you must keep the red wire that comes out of the chimney like hole intact. You can do this by taking the panel in the middle of the car off with its two screws, putting that wire through the side of the car, and screwing that piece back on. 
 
 We need to cut the yellow, gray, green, and blue wires in a way that allows us to extend them and make them into GPIO connectors. I like to cut them fairly close to the middle of the car allowing most of the wire that runs to the two ends of the car to still be intact. 
 
 ### Setup Wires
-![GetWires](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/InternalView.jpg)
+![GetWires](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/InternalView.jpg)
 
 Once this is completed, we need to make these cables both long enough and able to be inserted into the AutoPhat's Pheonix connector. This can be done in a multitude of ways. You can solder these connectors, connect them via GPIO connectors, or simply twist the tips of wires and electrical tape them together. 
 
 Of course, soldering is the best method of securing a connection but all 3 of them will suffice. These cables need to reach 3/4 down the car indicated in the image below. A fair amount of slack is recommended. 
 
-![GPIOWhere?](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/Wires.jpg)
+![GPIOWhere?](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/Wires.jpg)
 
 ### Gluing Raspberry Pi Zero W
 Now lets tackle the Raspberry Pi. Take your hot glue gun and glue the pi in the same spot I did in the image below. The camera connector, the white strip with a gray strip on one of the ends of the pi, on the edge of the inside body of the car. Position shown below.
 
-![RaspberryPiPosition](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/RaspberryPiPosition.jpg)
+![RaspberryPiPosition](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/RaspberryPiPosition.jpg)
 
 ### Attaching IR Sensor Array
 We next need to attach the IR sensor array to the bottom front of the car. The position is shown in the image below. It does not have to be exact but you do need to make sure that the wheels are not able to come in contact with this IR array when the wheels are turning. 
 
-![IRSensor](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/IRSensorPos.jpg)
+![IRSensor](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/IRSensorPos.jpg)
 
-![IRSensor2](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/IRPosition.jpg)
+![IRSensor2](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/IRPosition.jpg)
 
 ### AutoPhat Configuration
 Next, we are going to put the AutoPhat on the top of the Raspberry Pi. The black bar on the bottom of it connects to the GPIO connectors on the Raspberry Pi. Face it so the green or black phoenix connectors are facing the back of the car. In the image below they are black. 
 
 DO NOT hot glue the AutoPhat to anything. It will stay in place by the friction of the GPIO connectors on the Raspberry Pi. 
 
-![AutoPhat](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/Autophat.jpg)
+![AutoPhat](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/Autophat.jpg)
 
 ### Phoenix Connectors
 Then connect the gray and yellow wires to MTRA1 and MTRA2 respectively. Then connect the blue and green wires to MTRB1 and MTRB2 respectively. To connect the wires to the Phoenix connectors, simply unscrew the top flathead screw until the wire is able to enter in the connector and then tighten it down.
 
-![Pheonix](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/Pheonix.jpg)
+![Pheonix](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/Pheonix.jpg)
 
 ### Connecting GPIO Wires to Raspberry PI
 Now connect the IR sensor connector to the IR sensor and run the wires from the front of the car to the Sparkfun Autophat and connect them to the GPIO pins in the electrical diagram above. 
 
 ORDER MATTERS!!!
 
-![IRSensorConnect](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/FrontView.jpg)
+![IRSensorConnect](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/FrontView.jpg)
 
 ### Outer Body
 That is all that needs to be done to the internal of the car. Now get the lid back in front of you along with your hot glue gun. Below are images on how to route the camera wire and the power cable 
@@ -74,13 +74,13 @@ which will run from the back of the car. The car is powered by a battery bank wh
 
 This is where you can be creative for as long as these connectors can make it from camera to camera slot on the Pi, and from the battery bank to the AutoPhats USB C connector, you can connect it how you would like. 
 
-![ImagesOfOuterCar](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/CamWireView.jpg)
+![ImagesOfOuterCar](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/CamWireView.jpg)
 
-![ImagesOfOuterCar2](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/OverallView.jpg)
+![ImagesOfOuterCar2](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/OverallView.jpg)
 
-![ImagesOfOuterCar3](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/CamConnector.jpg)
+![ImagesOfOuterCar3](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/CamConnector.jpg)
 
-![ImagesOfOuterCar](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/TutorialImages/CamGlue.jpg)
+![ImagesOfOuterCar](https://github.com/herolab-uga/herocars/raw/main/Images/TutorialImages/CamGlue.jpg)
 
 Once you connect those two wires to the internals, you just need the micro sd card with Raspbian to go into the Pi within the car. However, more setup is required to be able to connect to the Raspberry Pi. Below is a complete comprehensive guide to setting the software side of this project up. 
 
