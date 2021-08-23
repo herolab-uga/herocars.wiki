@@ -16,7 +16,7 @@ The track design we went with for Racetrack One is a European Formula 1 style wi
 
 ### Trackers 
 The car below has 5 trackers that line the front of the car. It may look like one line but that is because to get the best error we need to have overlapping trackers in order to tell if the car is between two trackers. This is done for error accuracy as we will discuss below. <br><br>
-![Trackers](https://github.com/herolab-uga/herocars/raw/main/Images/Capture.PNG)
+![Trackers](https://github.com/herolab-uga/herocars/blob/main/Images/Capture.png)
 
 ### Timescale
 Sometimes minor adjustments can make a huge difference but only really show themselves after multiple laps. You can see these changes by adjusting the Timescale value. This will speed up the game clock within the simulation and everything will run either faster or slower depending on how you change that value. The default is 1 and if you change it to 2 it will double the in-sim time; if you change it to .5, it will half the in-sim time.
