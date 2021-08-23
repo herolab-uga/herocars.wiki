@@ -1,8 +1,12 @@
 ## Lets talk Unity! 
 
 This simulation was built in a 3D Unity Engine and is capable of driving just like a normal car can. One exception being that the car does not have a driver! We will be using Unity's Physics Engine to provide simulated turning and gravitational forces that a normal car would be dealing with. 
+
 ## Download Instructions
 Download the simulator named "LTG Unity App.zip" from [here](https://drive.google.com/drive/folders/1RMDtTixqXUZ7V4py19jaiBisJ4j9TsJu). Once you download it, unzip it and run the executable named "LTG_PROJECT_3D_SIMULATION" inside the unzipped folder. Currently, we release executable only for Windows OS but in the future, we will release the executables for other OS as well.
+
+## Demo of the Simulator Software
+![Demo Vid](https://github.com/herolab-uga/herocars/blob/main/Images/DemoVid.gif)
 
 Then click Racetrack One and you will be taken to the simulator of racetrack 1.
 ## How the Simulator Works?
@@ -26,3 +30,5 @@ You can adjust the top speed at which the car moves by changing the Max Speed va
 
 ### Mini-map
 There is a mini-map in the top right that gives the user the ability to change to different camera views within the window given. There are three views: the overhead of the entire track, overhead of the car, and a hood view of the car. 
+
+
