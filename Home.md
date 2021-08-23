@@ -1,4 +1,4 @@
-# Welcome to the LTG Project wiki!
+# Welcome to the HeRoCars Project wiki!
 In this research, we focus on innovation in low-cost, open, intuitive learning and  education  methodologies  for  teaching  Robotics,  AI,  and  related  subjects. Here,  we  integrate  the  use  of  games  (e.g.,  Unity simulator  tool  for  testing robotic algorithms) and toys (RC vehicles converted to innovative robot plat-forms) in the proposed project. We first transform (robotize) a commercial RC car into a programmable car capable of sensing its environment through cameras and IR sensors and moving on a race track on its own using a microcomputer unit. Then, we develop a game-inspired Unity-based simulator for the car. Both the real car and the simulator are integrated in terms of the same educational modules that help teach and learn Robotics and AI concepts such as lane following and motor control.
 
 
