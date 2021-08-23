@@ -77,10 +77,3 @@ If this comes back that is not running, you can re-create the service by running
 ```
 python3 LTG-RC-Car\AI_Driver\main.py
 ```
-
-
-## Authors
-
-* **Anderson Molter** - (https://github.com/andersonmolter1)
-* **Sanjay Sarma** - (https://github.com/sanjayovs)
-* PI: Prof. Ramviyas Parasuraman - HeRoLab UGA - (http://hero.uga.edu)
