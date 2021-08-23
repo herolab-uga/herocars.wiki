@@ -56,9 +56,3 @@ http://hero.uga.edu/
 </p>
 
 
-
-## RC Car
-![RC Car](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/PoliceCam.jpg?raw=true)
-## RC Car Driving Around the Track
-![RC Car Driving Around the Track](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/CarDriving.gif)
-
