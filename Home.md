@@ -26,6 +26,8 @@ There are two guides for building the car and installing the software. It is rec
 ![RC Car](https://github.com/herolab-uga/herocars/blob/main/Images/PoliceCam.jpg?raw=true)
 ## Demo of the Robotized RC Car Driving Around the Track
 ![RC Car Driving Around the Track](https://github.com/herolab-uga/herocars/blob/main/Images/CarDriving.gif)
+## Demo of the Simulator Software
+![Demo Vid](Images/DemoVid.gif)
 
 
 
