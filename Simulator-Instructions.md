@@ -2,7 +2,7 @@
 
 This simulation was built in a 3D Unity Engine and is capable of driving just like a normal car can. One exception being that the car does not have a driver! We will be using Unity's Physics Engine to provide simulated turning and gravitational forces that a normal car would be dealing with. 
 ## Download Instructions
-Download the simulator at [here](https://drive.google.com/file/d/1c5N66ifdT2gVT21RuaAA4seZ8EJyo2wX/view?usp=sharing). Once you download it, unzip it and run the executable named "LTG_PROJECT_3D_SIMULATION" inside the unzipped folder.
+Download the simulator named "LTG Unity App.zip" from [here](https://drive.google.com/drive/folders/1RMDtTixqXUZ7V4py19jaiBisJ4j9TsJu). Once you download it, unzip it and run the executable named "LTG_PROJECT_3D_SIMULATION" inside the unzipped folder. Currently, we release executable only for Windows OS but in the future, we will release the executables for other OS as well.
 
 Then click Racetrack One and you will be taken to the simulator of racetrack 1.
 ## How the Simulator Works?
