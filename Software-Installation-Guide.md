@@ -4,7 +4,7 @@ Download the *.img file named "LTG_RPi_SDCardImage.img" to your local folder on 
 
 Use an imaging tool such as Balena Etcher https://www.balena.io/etcher/ to write the .img file to your SD card by selecting the image and your micro sd card slot. Then select flash!
 
-![Balena](https://github.com/herolab-uga/herocars/raw/main/Images/Balena.jpg)
+![Balena](https://github.com/herolab-uga/herocars/raw/main/Images/Balena.jfif)
 
 Once the image is flashed, take out the micro SD card and insert it back into your computer. 
 
