@@ -8,15 +8,15 @@ Then click Racetrack One and you will be taken to the simulator of racetrack 1.
 ## How the Simulator Works?
 ### Error Tracking
 In order to tell where the car is, we need to give the car something to interact with. If this were the real world, we would be able to bounce light easily off a surface and receive that light back to us. However, in the virtual world, light physics is very expensive! No it doesn't cost money, it cost computational resources! So instead of using light, we use what Unity is very good at, physical detection. Along the middle of our track runs a thin tall wall that physical contact indicators will be able to tell they are within this wall. Now, the car is able to pass through this barrier and does not affect the cars movement in any way, as in bouncing off the wall, but this barrier lets the car pass right through it as if it wasn't even there. This type of collider is called a Trigger Collider the collision is called a Trigger Collision within Unity. So all we need to do is add 5 Box Colliders which can tell if it has collided with the middle of our track, and we are good to go for data collection! If you are interested more in finding out about these trigger colliders or colliders in Unity in general, you can more at [here](https://medium.com/nerd-for-tech/unity-development-collisions-vs-triggers-740d455757bf) <br><br>
-![Center Piece](https://github.com/andersonmolter1/LTG-Project-3D-RC-Car-Simulation/blob/master/Images/CenterTrack.png)
+![Center Piece](https://github.com/herolab-uga/herocars/raw/main/Images/CenterTrack.png)
 
 ### Aesthetic Design
 The track design we went with for Racetrack One is a European Formula 1 style with sharp turns and varying turn severity. We see many turn types and many severities along with some straight-aways to give us a good judge on our cars performance. <br><br>
-![European Racetrack](https://github.com/andersonmolter1/LTG-Project-3D-RC-Car-Simulation/blob/master/Images/EuropeanRacetrack.png)
+![European Racetrack](https://github.com/herolab-uga/herocars/raw/main/Images/EuropeanRacetrack.png)
 
 ### Trackers 
 The car below has 5 trackers that line the front of the car. It may look like one line but that is because to get the best error we need to have overlapping trackers in order to tell if the car is between two trackers. This is done for error accuracy as we will discuss below. <br><br>
-![Trackers](https://github.com/andersonmolter1/LTG-Project-3D-RC-Car-Simulation/blob/master/Images/Capture.PNG)
+![Trackers](https://github.com/herolab-uga/herocars/raw/main/Images/Capture.PNG)
 
 ### Timescale
 Sometimes minor adjustments can make a huge difference but only really show themselves after multiple laps. You can see these changes by adjusting the Timescale value. This will speed up the game clock within the simulation and everything will run either faster or slower depending on how you change that value. The default is 1 and if you change it to 2 it will double the in-sim time; if you change it to .5, it will half the in-sim time.
