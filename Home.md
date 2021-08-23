@@ -16,11 +16,11 @@ There are two guides for building the car and installing the software. It is rec
 [Click Here](https://github.com/herolab-uga/herocars/wiki/Software-Assembly-Guide) for the software installation guide.
 
 ## RC Car Simulation in Unity Game Environment
-[Click Here](https://github.com/herolab-uga/herocars/wiki/Simulator-Instructions) for instructions, information and a link to download our RC car simulation!
+[Click Here](https://github.com/herolab-uga/herocars/wiki/Simulator-Instructions) for instructions, information and a link to download our RC car simulator software designed with the Unity game engine!
 
 
 ## RC Car Interface Tool to Control and Test the Hardware Car (Integrated with the Simulation Software)
-[Click Here](https://github.com/herolab-uga/herocars/wiki/RC-Car-Interface) for instructions, information and a link to download our RC car simulation!
+[Click Here](https://github.com/herolab-uga/herocars/wiki/RC-Car-Interface) for instructions on how to use the Unity-based simulator software to interface and control the actual RC car
 
 ## Final Robotized RC Car After Assembly
 ![RC Car](https://github.com/herolab-uga/herocars/blob/main/Images/PoliceCam.jpg?raw=true)
