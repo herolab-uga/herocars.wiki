@@ -4,7 +4,7 @@ Download the *.img file named "LTG_RPi_SDCardImage.img" to your local folder on 
 
 Use an imaging tool such as Balena Etcher https://www.balena.io/etcher/ to write the .img file to your SD card by selecting the image and your micro sd card slot. Then select flash!
 
-![Balena](https://github.com/andersonmolter1/LTG-Project-3D-RC-Car-Simulation/blob/master/Balena.JPG)
+![Balena](https://github.com/herolab-uga/herocars/raw/main/Images/Balena.JPG)
 
 Once the image is flashed, take out the micro SD card and insert it back into your computer. 
 
@@ -20,9 +20,10 @@ network={
     ssid="herolabcar"
     psk="herolabcar"
 }
+
 network={
-    ssid="Name of Network"
-    psk="Password of Network"
+    ssid="Your Network SSID"
+    psk="Password of Your Network"
 }
 ```
 If your network is not listed, add in your network name and password in the open option. Once you have named this file wpa_supplicant.conf and selected the All Files option, you may save this file. 
