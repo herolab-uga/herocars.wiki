@@ -1,7 +1,7 @@
 ## About
 An interface is within the Unity application that will allow you to connect to the RC car and interact with the car. 
 ## Download
-To use this interface, download the zip [here](https://drive.google.com/file/d/1c5N66ifdT2gVT21RuaAA4seZ8EJyo2wX/view?usp=sharing).
+To use this interface, download the zip [here](https://drive.google.com/drive/folders/1RMDtTixqXUZ7V4py19jaiBisJ4j9TsJu).
 
 Unzip it and run LTG_PROJECT_3D_SIMULATION.exe
 
