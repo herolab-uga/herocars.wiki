@@ -1,6 +1,6 @@
 ## Imaging Micro SD Card
 
-Download the *.img file to your local folder on your laptop [here](https://drive.google.com/file/d/1wfYUv_XY_r4GxCD1RviOiD9DRL-edjMN/view?usp=sharing)
+Download the *.img file named "LTG_RPi_SDCardImage.img" to your local folder on your laptop [here](https://drive.google.com/drive/folders/1RMDtTixqXUZ7V4py19jaiBisJ4j9TsJu)
 
 Use an imaging tool such as Balena Etcher https://www.balena.io/etcher/ to write the .img file to your SD card by selecting the image and your micro sd card slot. Then select flash!
 
