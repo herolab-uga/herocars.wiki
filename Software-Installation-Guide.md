@@ -59,11 +59,11 @@ sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get install git -y
 ```
 To use download and run the scripts within this repo, you must first clone the repo with the command
 ```
-git clone https://github.com/andersonmolter1/LTG-RC-Car/
+git clone https://github.com/herolab-uga/herocars
 ```
 The script we will be running below will prompt ask for what you would like the static ip of the raspberry pi to be, enter it and hit enter and allow the installation to proceed. The command to run this script is below.
 ```
-sudo ./LTG-RC-Car/Setup/Install.sh
+sudo ./herocars/Setup/Install.sh
 ```
 A prompt will open up with different options for the camera setup after a little while, just hit enter and let the installation proceed.
 
@@ -76,5 +76,5 @@ sudo systemctl status LTG.service
 ```
 If this comes back that is not running, you can re-create the service by running the ServiceMaker.sh script and this will re-create the service. If that fails as well, you can manually run the script for car operations with the command below.
 ```
-python3 LTG-RC-Car\AI_Driver\main.py
+python3 herocars\AI_Driver\main.py
 ```
