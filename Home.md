@@ -22,3 +22,31 @@ There are two guides for building the car and installing the software. It is rec
 ![RC Car](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/PoliceCam.jpg?raw=true)
 ## RC Car Driving Around the Track
 ![RC Car Driving Around the Track](https://github.com/andersonmolter1/LTG-RC-Car/blob/master/Images/CarDriving.gif)
+
+
+
+## Core contributors
+
+* **Anderson Molter** - (https://github.com/andersonmolter1)
+
+* **Sanjay Sarma O.V** - (https://github.com/sanjayovs)
+
+* PI: Prof. Ramviyas Parasuraman - HeRoLab,  UGA - (http://hero.uga.edu)
+
+* Co-PI: Prof. Prashant Doshi - THINC Lab, UGA - (http://thinc.cs.uga.edu)
+
+
+
+
+
+## Heterogeneous Robotics (HeRoLab)
+
+This project is a part of a Learning Technology Grant (LTG) project at the Heterogeneous Robotics Research Lab (HeRoLab) of the University of Georgia.
+
+Please contact hero at uga . edu for any queries
+
+http://hero.uga.edu/
+
+<p align="center">
+<img src="http://hero.uga.edu/wp-content/uploads/2021/04/herolab_newlogo_whitebg.png" width="300">
+</p>
