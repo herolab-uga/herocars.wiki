@@ -45,7 +45,7 @@ To connect on the other device, go to the Wi-Fi settings on that device, find yo
 ## Set Static IP Address
 If you used the image provided, the car will not have a static IP address.  If you would like to set one, that can be done with the command 
 ```
-sudo /home/pi/LTG-RC-Car/SetStaticIP.sh
+sudo /home/pi/herocars/SetStaticIp.sh
 ```
 It will prompt you to provide a static IP, use the range 192.168.0.0 – 192.168.255.255, and then type in your routers IP address or the default gateway. This will likely be 192.168.1.1 or 192.168.0.1.
 
